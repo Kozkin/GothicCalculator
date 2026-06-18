@@ -1,0 +1,19 @@
+{
+  "name": "Калькулятор замка Gothic 1 Remake",
+  "short_name": "Gothic Lock",
+  "description": "Оффлайн-калькулятор замков Gothic 1 Remake",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#171717",
+  "theme_color": "#171717",
+  "icons": [
+    {
+      "src": "./assets/calc.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

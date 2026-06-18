@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#171717">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Gothic Lock">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>Калькулятор замка Gothic 1 Remake</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./assets/calc.png">
+  <link rel="icon" href="./assets/calc.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="workspace" aria-labelledby="app-title">
+      <header class="topbar">
+        <div class="brand">
+          <img src="./assets/calc.png" alt="" class="brand-icon">
+          <div>
+            <h1 id="app-title">Калькулятор замка</h1>
+            <p>Gothic 1 Remake</p>
+          </div>
+        </div>
+        <button id="installButton" class="ghost-button" type="button" hidden>Установить</button>
+      </header>
+
+      <div class="layout">
+        <form id="puzzleForm" class="panel input-panel">
+          <div class="section-head">
+            <h2>Данные замка</h2>
+            <p>Диапазон фиксирован: 1-7, цель: все штифты в позиции 4.</p>
+          </div>
+
+          <label class="field plate-count">
+            <span>Количество пластин</span>
+            <div id="plateCount" class="plate-wheel-host"></div>
+          </label>
+
+          <section class="form-section">
+            <h3>Позиции после сброса</h3>
+            <div id="positionsGrid" class="positions-grid"></div>
+          </section>
+
+          <section class="form-section">
+            <h3>Движения</h3>
+            <div id="movesGrid" class="moves-grid"></div>
+          </section>
+
+          <div class="actions">
+            <button id="exampleButton" type="button">Пример</button>
+            <button id="calculateButton" class="primary-button" type="submit">Рассчитать</button>
+            <button id="clearButton" type="button">Очистить</button>
+          </div>
+
+          <p id="statusText" class="status" role="status"></p>
+        </form>
+
+        <section class="results-column">
+          <article class="panel result-panel">
+            <div class="section-head">
+              <h2>Результат ходов</h2>
+              <p id="resultSummary">Заполни данные и нажми расчет.</p>
+            </div>
+            <div id="movesResult" class="move-output empty">Нет расчета.</div>
+          </article>
+
+          <article class="panel trace-panel">
+            <div class="section-head">
+              <h2>Проверка состояний</h2>
+              <p>Пошаговая защита от выхода за границы.</p>
+            </div>
+            <div id="traceResult" class="trace-output empty">Нет расчета.</div>
+          </article>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

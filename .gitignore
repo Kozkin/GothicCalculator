@@ -1,0 +1,13 @@
+bin/
+obj/
+build/
+*.user
+*.suo
+.vs/
+.idea/
+.vscode/
+TestResults/
+*.log
+*.tmp
+*.bak
+*.cache
